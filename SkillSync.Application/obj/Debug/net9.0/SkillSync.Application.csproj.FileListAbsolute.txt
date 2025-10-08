@@ -1,0 +1,16 @@
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\bin\Debug\net9.0\SkillSync.Application.deps.json
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\bin\Debug\net9.0\SkillSync.Application.dll
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\bin\Debug\net9.0\SkillSync.Application.pdb
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\bin\Debug\net9.0\SkillSync.Domain.dll
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\bin\Debug\net9.0\SkillSync.Domain.pdb
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\obj\Debug\net9.0\SkillSync.Application.csproj.AssemblyReference.cache
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\obj\Debug\net9.0\SkillSync.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\obj\Debug\net9.0\SkillSync.Application.AssemblyInfoInputs.cache
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\obj\Debug\net9.0\SkillSync.Application.AssemblyInfo.cs
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\obj\Debug\net9.0\SkillSync.Application.csproj.CoreCompileInputs.cache
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\obj\Debug\net9.0\SkillSync.Application.sourcelink.json
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\obj\Debug\net9.0\SkillSyn.94528D6A.Up2Date
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\obj\Debug\net9.0\SkillSync.Application.dll
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\obj\Debug\net9.0\refint\SkillSync.Application.dll
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\obj\Debug\net9.0\SkillSync.Application.pdb
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Application\obj\Debug\net9.0\ref\SkillSync.Application.dll

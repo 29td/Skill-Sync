@@ -1,0 +1,12 @@
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Domain\bin\Debug\net9.0\SkillSync.Domain.deps.json
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Domain\bin\Debug\net9.0\SkillSync.Domain.dll
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Domain\bin\Debug\net9.0\SkillSync.Domain.pdb
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Domain\obj\Debug\net9.0\SkillSync.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Domain\obj\Debug\net9.0\SkillSync.Domain.AssemblyInfoInputs.cache
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Domain\obj\Debug\net9.0\SkillSync.Domain.AssemblyInfo.cs
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Domain\obj\Debug\net9.0\SkillSync.Domain.csproj.CoreCompileInputs.cache
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Domain\obj\Debug\net9.0\SkillSync.Domain.sourcelink.json
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Domain\obj\Debug\net9.0\SkillSync.Domain.dll
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Domain\obj\Debug\net9.0\refint\SkillSync.Domain.dll
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Domain\obj\Debug\net9.0\SkillSync.Domain.pdb
+C:\Users\giles\Desktop\Skill-Sync\SkillSync.Domain\obj\Debug\net9.0\ref\SkillSync.Domain.dll
